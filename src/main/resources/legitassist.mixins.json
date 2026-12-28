@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.legitassist.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["GlowMixin", "GlowColorMixin", "TurnMixin", "LocalPlayerMixin", "InteractMixin", "CameraHudMixin", "ScreenshotMixin", "KeyMappingMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
